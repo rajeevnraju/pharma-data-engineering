@@ -1,0 +1,68 @@
+kafka/connectors/*.json
+kafka/connectors/*.json
+
+# Snowflake credentials
+snowflake/keys/
+snowflake/.env
+airflow/config/batch.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p8
+*.p12
+*.pfx
+credentials.json
+connections.toml
+
+# Runtime files
+logs/
+*.log
+airflow.db
+ivy-cache/
+checkpoints/
+spark-warehouse/
+metastore_db/
+
+# Generated datasets
+data/historical/medicine_sales.jsonl
+data/processed/
+data/output/
+output/
+*.crc
+_SUCCESS
+
+# Dependencies and backup files
+*.jar
+*.zip
+*.bak
+*.backup.py
+
+# Temporary files
+L.REPORT_DATA:*
+.idea/
+.vscode/
+
+# Generated forecasting models
+forecasting/models/
+forecasting/output/
+forecasting/results/
+
+# Snowflake generated batches
+snowflake/batches/
+snowflake/logs/
+
+# Generated master data
+data/master/
+
+# Local Snowflake configuration
+forecasting/config/snowflake_config.py

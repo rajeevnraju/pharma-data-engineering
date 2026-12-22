@@ -1,0 +1,61 @@
+{
+    "execution_id": "6e3ec390-d0b6-4031-ac2f-8571393a28b4",
+    "pipeline_name": "PHARMA_RECONCILIATION",
+    "start_timestamp": "2026-12-16T01:03:44.017837+00:00",
+    "watermarks": {
+        "postgresql": 1674,
+        "mongodb": 1674,
+        "snowflake": 1674,
+        "common": 1674
+    },
+    "event_counts": {
+        "postgresql": 1674,
+        "mongodb": 1674,
+        "snowflake": 1674
+    },
+    "event_checks": {
+        "postgres_to_mongo": true,
+        "postgres_to_snowflake": true,
+        "mongo_to_snowflake": true
+    },
+    "financial_checks": {
+        "postgres_to_mongo": true,
+        "postgres_to_snowflake": true,
+        "mongo_to_snowflake": true,
+        "postgres_financial_rules": true,
+        "mongo_financial_rules": true,
+        "snowflake_financial_rules": true
+    },
+    "financial_totals": {
+        "postgresql": {
+            "transactions": 282,
+            "quantity": 575,
+            "total_amount": "7583828.00",
+            "insurance_approved_amount": "4061279.85",
+            "copay_assistance_amount": "56661.61",
+            "patient_paid_amount": "3465886.54"
+        },
+        "mongodb": {
+            "transactions": 282,
+            "quantity": 575,
+            "total_amount": "7583828.00",
+            "insurance_approved_amount": "4061279.85",
+            "copay_assistance_amount": "56661.61",
+            "patient_paid_amount": "3465886.54"
+        },
+        "snowflake": {
+            "transactions": 282,
+            "quantity": 575,
+            "total_amount": "7583828.00",
+            "insurance_approved_amount": "4061279.85",
+            "copay_assistance_amount": "56661.61",
+            "patient_paid_amount": "3465886.54"
+        }
+    },
+    "total_checks": 9,
+    "passed_checks": 9,
+    "failed_checks": 0,
+    "data_quality_score": 100.0,
+    "status": "PASS",
+    "end_timestamp": "2026-12-16T01:03:48.798223+00:00"
+}
